@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>ObatPage</class>
+ <widget class="QWidget" name="ObatPage">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Manajemen Obat</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item>
+    <layout class="QHBoxLayout" name="btn_layout">
+     <item>
+      <widget class="QPushButton" name="btn_new">
+       <property name="styleSheet">
+        <string notr="true">background: #3B82F6; color: white; padding: 10px; border-radius: 5px;</string>
+       </property>
+       <property name="text">
+        <string>+ Tambah Obat Baru</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btn_add">
+       <property name="styleSheet">
+        <string notr="true">background: #F59E0B; color: white; padding: 10px; border-radius: 5px; margin-left: 5px;</string>
+       </property>
+       <property name="text">
+        <string>🔄 Update Stok</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btn_delete">
+       <property name="styleSheet">
+        <string notr="true">background: #EF4444; color: white; padding: 10px; border-radius: 5px; margin-left: 5px;</string>
+       </property>
+       <property name="text">
+        <string>🗑 Hapus Obat</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <spacer name="horizontalSpacer">
+       <property name="orientation">
+        <enum>Qt::Horizontal</enum>
+       </property>
+       <property name="sizeHint" stdset="0">
+        <size>
+         <width>40</width>
+         <height>20</height>
+        </size>
+       </property>
+      </spacer>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <widget class="QTableWidget" name="table">
+     <property name="selectionBehavior">
+      <enum>QAbstractItemView::SelectRows</enum>
+     </property>
+     <column>
+      <property name="text">
+       <string>ID</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>Nama Obat</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>Stok</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>Harga</string>
+      </property>
+     </column>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

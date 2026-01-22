@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>DashboardPage</class>
+ <widget class="QWidget" name="DashboardPage">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Dashboard Utama</string>
+  </property>
+  <property name="styleSheet">
+   <string>background-color: #F8FAFC;</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <property name="leftMargin">
+    <number>30</number>
+   </property>
+   <property name="topMargin">
+    <number>30</number>
+   </property>
+   <property name="rightMargin">
+    <number>30</number>
+   </property>
+   <property name="bottomMargin">
+    <number>30</number>
+   </property>
+   <item>
+    <widget class="QLabel" name="header">
+     <property name="styleSheet">
+      <string>font-size: 26px; font-weight: bold; color: #1E293B; margin-bottom: 20px;</string>
+     </property>
+     <property name="text">
+      <string>Dashboard Utama</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="card_layout">
+     <item>
+      <widget class="QFrame" name="card_pasien">
+       <property name="minimumSize">
+        <size>
+         <width>220</width>
+         <height>130</height>
+        </size>
+       </property>
+       <property name="maximumSize">
+        <size>
+         <width>220</width>
+         <height>130</height>
+        </size>
+       </property>
+       <property name="styleSheet">
+        <string>background: white; border-radius: 12px; border-left: 8px solid #3B82F6;</string>
+       </property>
+       <layout class="QVBoxLayout" name="v_lay_1">
+        <item>
+         <widget class="QLabel" name="lbl_total_pasien">
+          <property name="styleSheet">
+           <string>color: #64748B; font-weight: bold;</string>
+          </property>
+          <property name="text">
+           <string>Total Pasien</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="val_pasien">
+          <property name="styleSheet">
+           <string>font-size: 32px; font-weight: 800; color: #3B82F6;</string>
+          </property>
+          <property name="text">
+           <string>0</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </item>
+     <item>
+      <widget class="QFrame" name="card_dokter">
+       <property name="minimumSize">
+        <size>
+         <width>220</width>
+         <height>130</height>
+        </size>
+       </property>
+       <property name="maximumSize">
+        <size>
+         <width>220</width>
+         <height>130</height>
+        </size>
+       </property>
+       <property name="styleSheet">
+        <string>background: white; border-radius: 12px; border-left: 8px solid #10B981;</string>
+       </property>
+       <layout class="QVBoxLayout" name="v_lay_2">
+        <item>
+         <widget class="QLabel" name="lbl_total_dokter">
+          <property name="styleSheet">
+           <string>color: #64748B; font-weight: bold;</string>
+          </property>
+          <property name="text">
+           <string>Total Dokter</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="val_dokter">
+          <property name="styleSheet">
+           <string>font-size: 32px; font-weight: 800; color: #10B981;</string>
+          </property>
+          <property name="text">
+           <string>0</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </item>
+     <item>
+      <widget class="QFrame" name="card_antrian">
+       <property name="minimumSize">
+        <size>
+         <width>220</width>
+         <height>130</height>
+        </size>
+       </property>
+       <property name="maximumSize">
+        <size>
+         <width>220</width>
+         <height>130</height>
+        </size>
+       </property>
+       <property name="styleSheet">
+        <string>background: white; border-radius: 12px; border-left: 8px solid #F59E0B;</string>
+       </property>
+       <layout class="QVBoxLayout" name="v_lay_3">
+        <item>
+         <widget class="QLabel" name="lbl_antrian">
+          <property name="styleSheet">
+           <string>color: #64748B; font-weight: bold;</string>
+          </property>
+          <property name="text">
+           <string>Antrian Menunggu</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="val_antrian">
+          <property name="styleSheet">
+           <string>font-size: 32px; font-weight: 800; color: #F59E0B;</string>
+          </property>
+          <property name="text">
+           <string>0</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <spacer name="verticalSpacer">
+     <property name="orientation">
+      <enum>Qt::Vertical</enum>
+     </property>
+     <property name="sizeHint" stdset="0">
+      <size>
+       <width>20</width>
+       <height>40</height>
+      </size>
+     </property>
+    </spacer>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
